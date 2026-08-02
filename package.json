@@ -1,0 +1,18 @@
+{
+  "name": "json-shape-diff-typescript",
+  "version": "1.0.0",
+  "description": "Explain structural differences between JSON documents",
+  "type": "module",
+  "bin": {"json-shape-diff": "dist/index.js"},
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "check": "tsc -p tsconfig.json --noEmit"
+  },
+  "keywords": ["json", "schema", "diff", "cli"],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0"
+  }
+}
